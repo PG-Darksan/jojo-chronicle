@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ジョジョ部別完全解説クロニクル — JOJO CHRONICLE｜第1部〜第9部・血統図・スタンド図鑑</title>
+  <meta
+    name="description"
+    content="『ジョジョの奇妙な冒険』第1部ファントムブラッドから連載中の第9部The JOJOLandsまで全9部を部毎に徹底解説。ネタバレ切替あらすじ、二つの世界線のジョースター家血統図、パラメータ六角チャート付き代表スタンド図鑑35体、初心者向け入門診断＆検定クイズを収録。"
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="ジョジョ部別完全解説クロニクル — JOJO CHRONICLE｜第1部〜第9部アーカイブ" />
+  <meta
+    property="og:description"
+    content="第1部〜第9部の物語・主要キャラクター・二つの世界線血統図・スタンド能力レーダーチャート・初心者おすすめ診断を網羅した部別解説Webアーカイブ。"
+  />
+  <meta property="og:url" content="https://pg-darksan.github.io/jojo-chronicle/" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=JetBrains+Mono:wght@500;700&family=Noto+Sans+JP:wght@400;500;600;700&family=Shippori+Mincho:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css?v=1" />
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("jojo_chronicle_theme");
+        if (saved === "dark" || (!saved && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (_) {}
+    })();
+  </script>
+</head>
+<body>
+  <!-- ======================================================================
+       Site Header
+       ====================================================================== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brand-home-link" aria-label="JOJO CHRONICLE トップへ">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 64 64" fill="none">
+            <polygon points="32,8 38.4,23.5 55,25 42.3,35.8 46.1,52 32,43.4 17.9,52 21.7,35.8 9,25 25.6,23.5" fill="#D9B05B"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">ジョジョ部別クロニクル</span>
+          <span class="brand-sub">JOJO CHRONICLE</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="メインナビゲーション">
+        <a href="#parts" class="nav-link" id="nav-parts-link">第1〜9部解説</a>
+        <a href="#bloodline" class="nav-link" id="nav-bloodline-link">血統図・世界線</a>
+        <a href="#stands" class="nav-link" id="nav-stands-link">スタンド図鑑</a>
+        <a href="#guide" class="nav-link" id="nav-guide-link">入門診断・検定</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#visitor-counter-section" class="header-counter" id="header-visitor-counter" title="サイト累計来客数を見る">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+            <circle cx="9" cy="7" r="4"></circle>
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+          </svg>
+          <span class="header-counter-label">来客</span>
+          <span class="header-counter-num tabular" id="header-visitor-count">---</span>
+        </a>
+
+        <a
+          href="https://hisator-notebook.com/"
+          target="_blank"
+          rel="sponsored noopener noreferrer"
+          class="header-pr-pill"
+          id="header-hisator-pr"
+          title="PR広告：HisatorNotebook 公式サイトへ"
+        >
+          <picture>
+            <source srcset="./assets/hisator-logo.webp" type="image/webp" />
+            <img src="./assets/hisator-logo.png" alt="" width="20" height="20" class="header-pr-logo" decoding="async" />
+          </picture>
+          <span class="header-pr-name">HisatorNotebook</span>
+          <span class="pr-mini-badge">PR</span>
+        </a>
+
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle-btn"
+          aria-label="ライト／ダークテーマを切替"
+          title="ライト／ダーク表示を切替"
+        ></button>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="メニューを開閉"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer">
+      <nav class="mobile-nav-list" aria-label="モバイルナビゲーション">
+        <a href="#parts">第1部〜第9部 完全解説</a>
+        <a href="#bloodline">ジョースター家 血統図・世界線</a>
+        <a href="#stands">バトル進化論 ＆ 代表スタンド図鑑</a>
+        <a href="#guide">初心者向け入門診断 ＆ 検定クイズ</a>
+        <a href="#visitor-counter-section">来客数カウンター</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ====================================================================
+         Hero Section
+         ==================================================================== -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-bg-layer" aria-hidden="true">
+        <picture>
+          <source srcset="./assets/hero-light.webp" type="image/webp" />
+          <img src="./assets/hero-light.jpg" alt="" class="hero-bg-img hero-bg-img-light" fetchpriority="high" />
+        </picture>
+        <picture>
+          <source srcset="./assets/hero-dark.webp" type="image/webp" />
+          <img src="./assets/hero-dark.jpg" alt="" class="hero-bg-img hero-bg-img-dark" />
+        </picture>
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container">
+        <div class="hero-inner">
+          <span class="hero-kicker">JOJO'S BIZARRE ADVENTURE ARCHIVE · 1987–2026</span>
+          <h1 class="hero-title" id="hero-heading">
+            ジョジョの奇妙な冒険<br />部別完全解説クロニクル
+            <span class="hero-title-sub">第1部ファントムブラッドから第9部 The JOJOLands まで、40年の人間賛歌を紐解く</span>
+          </h1>
+          <p class="hero-lead">
+            19世紀イギリスから現代ハワイまで、世代と並行世界を越えて受け継がれる「黄金の精神」の物語。全9部のあらすじ・ネタバレ配慮付き核心解説・主要キャラクター・二つの世界線の血統図・能力チャート付きスタンド図鑑を体系的にまとめました。
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#parts" class="btn btn-primary" id="hero-cta-parts">第1部から順に解説を読む</a>
+            <a href="#guide" class="btn btn-secondary" id="hero-cta-guide">どの部から始める？入門診断</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="hero-metric">
+              <span class="hero-metric-val">9 PARTS</span>
+              <span class="hero-metric-label">第1部〜第9部 完全網羅</span>
+            </div>
+            <div class="hero-metric">
+              <span class="hero-metric-val">2 WORLDS</span>
+              <span class="hero-metric-label">旧世界線 ＆ 新世界線</span>
+            </div>
+            <div class="hero-metric">
+              <span class="hero-metric-val">40 YEARS</span>
+              <span class="hero-metric-label">1986年末連載開始〜現在</span>
+            </div>
+            <div class="hero-metric">
+              <span class="hero-metric-val">35 STANDS</span>
+              <span class="hero-metric-label">6軸チャート付き図鑑</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-part-strip">
+          <span class="hero-part-strip-label">QUICK INDEX — 解説を読みたい部を選択</span>
+          <div class="quick-part-list" id="hero-quick-parts"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Section 01: Part-by-Part Chronicle (Parts I – IX)
+         ==================================================================== -->
+    <section class="section" id="parts" aria-labelledby="parts-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">SECTION 01 · PART-BY-PART MONOGRAPH</span>
+            <h2 class="section-title" id="parts-heading">第1部〜第9部 部別徹底解説</h2>
+            <p class="section-desc">
+              部ごとに主人公・舞台・ジャンル・戦闘ルールが大きく変化するのがジョジョ最大の魅力です。タブから気になる部を選ぶか、全9部一覧で俯瞰比較できます。
+            </p>
+          </div>
+
+          <div class="segmented-control" role="group" aria-label="表示モード切替">
+            <button type="button" class="seg-btn is-active" id="view-detail-btn" data-part-view="detail" aria-pressed="true">部別詳細</button>
+            <button type="button" class="seg-btn" id="view-grid-btn" data-part-view="grid" aria-pressed="false">全9部一覧</button>
+          </div>
+        </div>
+
+        <div class="part-selector-wrap" id="part-selector-wrap">
+          <div class="universe-group-bar">
+            <div class="universe-legend">
+              <span class="universe-tag"><span class="universe-dot u1"></span>第1〜6部：オリジナル世界線（ジョナサン〜徐倫）</span>
+              <span class="universe-tag"><span class="universe-dot u2"></span>第7〜9部：SBR・新世界線（ジョニィ〜ジョディオ）</span>
+            </div>
+          </div>
+          <div class="part-tabs" id="part-tabs" role="tablist" aria-label="ジョジョ各部タブ"></div>
+        </div>
+
+        <article class="part-monograph" id="part-monograph" aria-live="polite"></article>
+        <div class="all-parts-grid" id="all-parts-grid" hidden></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Sponsor Banner: HisatorNotebook PR
+         ==================================================================== -->
+    <aside class="sponsor-band" aria-label="スポンサー広告：HisatorNotebook">
+      <div class="container">
+        <div class="sponsor-card">
+          <div class="sponsor-logo-wrap">
+            <picture>
+              <source srcset="./assets/hisator-logo.webp" type="image/webp" />
+              <img src="./assets/hisator-logo.png" alt="HisatorNotebook アプリアイコン" width="72" height="72" loading="lazy" decoding="async" />
+            </picture>
+          </div>
+
+          <div>
+            <span class="sponsor-pr-badge">PR · 広告</span>
+            <h3 class="sponsor-heading">マップもノートも動画も、1つに統合 — HisatorNotebook</h3>
+            <p class="sponsor-copy">
+              <strong>HisatorNotebook</strong> は、階層マインドマップ・自由ノート・PDF直接書き込み・Office / Markdown編集・広告非表示の集中動画プレイヤー・3大AI（ChatGPT / Gemini / Claude）＆3大 AI CLI 連携を一つにまとめた Windows / Android 向けオールインワン・ワークスペース。壮大なストーリー考察やキャラクター相関図・スタンド設定の整理、アニメ解説動画の集中視聴にも大活躍します。
+            </p>
+            <ul class="sponsor-features">
+              <li>階層マインドマップ ＆ 全体ミニマップ</li>
+              <li>広告なしの集中動画プレイヤー</li>
+              <li>2分割・4画面分割ワークスペース</li>
+              <li>PDF / Office / Markdown 直接編集</li>
+              <li>3大AI ＆ 3大 AI CLI 統合</li>
+            </ul>
+          </div>
+
+          <div class="sponsor-cta">
+            <a
+              class="btn btn-primary"
+              id="ad-mid-cta"
+              href="https://hisator-notebook.com/"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+            >
+              HisatorNotebook 公式サイトを見る ↗
+            </a>
+            <span class="sponsor-platform-note">Windows 10/11 · Android 8.0+ · 30言語対応</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ====================================================================
+         Section 02: Bloodline & Dual Universe Timeline
+         ==================================================================== -->
+    <section class="section section-alt" id="bloodline" aria-labelledby="bloodline-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">SECTION 02 · BLOODLINE &amp; TWO UNIVERSES</span>
+            <h2 class="section-title" id="bloodline-heading">ジョースター家 血統図 ＆ 二つの世界線</h2>
+            <p class="section-desc">
+              ジョジョを読み解くうえで最も重要なのが「第1〜6部」と「第7〜9部」が独立した並行世界であるという構造です。各人物カードをクリックすると該当部の解説へ移動します。
+            </p>
+          </div>
+
+          <div class="segmented-control" role="tablist" aria-label="世界線・年表切替">
+            <button type="button" role="tab" class="seg-btn is-active" id="tab-bloodline-u1" data-bloodline-tab="u1" aria-selected="true">第1〜6部（旧世界）</button>
+            <button type="button" role="tab" class="seg-btn" id="tab-bloodline-u2" data-bloodline-tab="u2" aria-selected="false">第7〜9部（新世界）</button>
+            <button type="button" role="tab" class="seg-btn" id="tab-bloodline-timeline" data-bloodline-tab="timeline" aria-selected="false">全9部 対比年表</button>
+          </div>
+        </div>
+
+        <div class="universe-explainer">
+          <div class="universe-card">
+            <span class="universe-card-kicker">UNIVERSE 01 · PARTS I – VI</span>
+            <h3>オリジナル世界線（一巡前）</h3>
+            <p>
+              1880年イギリスのジョナサンとディオの出会いから始まり、130年以上にわたってジョースター家とDIOの因縁を描く大河サーガ。第6部『ストーンオーシャン』で壮大な完結を迎えます。
+            </p>
+          </div>
+          <div class="universe-card">
+            <span class="universe-card-kicker">UNIVERSE 02 · PARTS VII – IX</span>
+            <h3>SBR・新世界線（パラレルワールド）</h3>
+            <p>
+              第7部『スティール・ボール・ラン』で舞台を一新した独立パラレルワールド。旧世界と似た名前や土地（杜王町など）が登場しつつ、1890年のジョニィから現代ハワイのジョディオへ新たな血脈が繋がります。
+            </p>
+          </div>
+        </div>
+
+        <div class="bloodline-panel" id="bloodline-content" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Section 03: Power Systems & Stand Encyclopedia
+         ==================================================================== -->
+    <section class="section" id="stands" aria-labelledby="stands-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">SECTION 03 · POWER SYSTEMS &amp; STAND ARCHIVE</span>
+            <h2 class="section-title" id="stands-heading">バトルシステム進化論 ＆ 代表スタンド図鑑</h2>
+            <p class="section-desc">
+              呼吸法「波紋」から「スタンド」「回転」、そして世界の法則そのものを操る現代的メカニズムへ。第3部〜第9部の代表的な35体を検索・絞り込み、カードクリックで6軸レーダーチャートを確認できます。
+            </p>
+          </div>
+        </div>
+
+        <div class="system-evolution-grid" id="power-systems-grid"></div>
+
+        <div class="stand-controls">
+          <label for="stand-search-input" class="sr-only">スタンド・使い手・能力で検索</label>
+          <input
+            type="search"
+            id="stand-search-input"
+            class="stand-search"
+            placeholder="スタンド名・本体名・能力・元ネタ楽曲で検索（例：時、吉良、Queen）"
+          />
+
+          <label for="stand-part-filter" class="sr-only">部で絞り込み</label>
+          <select id="stand-part-filter" class="stand-select">
+            <option value="all">すべての部（第3〜9部）</option>
+            <option value="3">第3部 スターダストクルセイダース</option>
+            <option value="4">第4部 ダイヤモンドは砕けない</option>
+            <option value="5">第5部 黄金の風</option>
+            <option value="6">第6部 ストーンオーシャン</option>
+            <option value="7">第7部 スティール・ボール・ラン</option>
+            <option value="8">第8部 ジョジョリオン</option>
+            <option value="9">第9部 The JOJOLands</option>
+          </select>
+
+          <label for="stand-category-filter" class="sr-only">タイプで絞り込み</label>
+          <select id="stand-category-filter" class="stand-select">
+            <option value="all">すべてのタイプ</option>
+            <option value="power">近距離パワー・肉弾戦型</option>
+            <option value="spacetime">時間・空間・次元操作型</option>
+            <option value="range">遠距離・遠隔操作型</option>
+            <option value="auto">自動操縦・法則型</option>
+            <option value="special">特殊干渉・進化・変身型</option>
+          </select>
+
+          <span class="stand-count-note tabular" id="stand-count-note"></span>
+        </div>
+
+        <div class="stand-grid" id="stand-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Section 04: Entry Guide Advisor & Knowledge Quiz
+         ==================================================================== -->
+    <section class="section section-alt" id="guide" aria-labelledby="guide-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">SECTION 04 · ENTRY ADVISOR &amp; CERTIFICATION QUIZ</span>
+            <h2 class="section-title" id="guide-heading">入門部診断 ＆ ジョジョ部別マスター検定</h2>
+            <p class="section-desc">
+              これからジョジョを楽しむ方向けの「おすすめ入門部診断」と、全9部の知識を試せるランダム10問の検定クイズを用意しました。
+            </p>
+          </div>
+
+          <div class="segmented-control" role="tablist" aria-label="診断・検定切替">
+            <button type="button" role="tab" class="seg-btn is-active" id="tab-guide-advisor" data-guide-tab="advisor" aria-selected="true">どの部から始める？診断</button>
+            <button type="button" role="tab" class="seg-btn" id="tab-guide-quiz" data-guide-tab="quiz" aria-selected="false">ジョジョ検定クイズ</button>
+          </div>
+        </div>
+
+        <div class="interactive-panel" id="guide-panel-body"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       Footer: Visitor Counter & HisatorNotebook PR Card
+       ====================================================================== -->
+  <footer class="site-footer" id="visitor-counter-section">
+    <div class="container">
+      <div class="footer-grid">
+        <section class="counter-panel" aria-labelledby="counter-heading">
+          <div class="counter-panel-head">
+            <h2 class="counter-panel-title" id="counter-heading">来客数カウンター</h2>
+            <span class="vc-status">
+              <span class="vc-status-dot" id="vc-status-dot" aria-hidden="true"></span>
+              <span id="vc-status-note">集計取得中…</span>
+            </span>
+          </div>
+
+          <div class="counter-metrics">
+            <div class="counter-card">
+              <span class="counter-card-label">累計来客数</span>
+              <span class="counter-card-val tabular" id="footer-visitor-count">---</span>
+            </div>
+            <div class="counter-card">
+              <span class="counter-card-label">本日の来客 (JST)</span>
+              <span class="counter-card-val tabular" id="today-visitor-count">---</span>
+            </div>
+            <div class="counter-card">
+              <span class="counter-card-label">あなたの訪問回数</span>
+              <span class="counter-card-val tabular" id="personal-visit-count">1</span>
+            </div>
+          </div>
+
+          <p class="counter-note">
+            同一ブラウザセッション内の再読み込みによる重複カウントを自動で防止し、日本標準時（JST）で日別来客数をリアルタイム集計しています。
+          </p>
+        </section>
+
+        <aside class="footer-pr-card" aria-label="フッター広告：HisatorNotebook">
+          <div class="footer-pr-head">
+            <picture>
+              <source srcset="./assets/hisator-logo.webp" type="image/webp" />
+              <img
+                src="./assets/hisator-logo.png"
+                alt="HisatorNotebook ロゴ"
+                width="52"
+                height="52"
+                class="footer-pr-icon"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+            <div>
+              <span class="sponsor-pr-badge">PR · 広告</span>
+              <h3 class="footer-pr-title">HisatorNotebook</h3>
+            </div>
+          </div>
+          <p class="footer-pr-desc">
+            マインドマップ・ノート・PDF直接書込・広告なしの集中動画プレイヤー・3大AI＆3大 AI CLI 連携を1つに統合した Windows / Android 向けオールインワン・ワークスペース。長編作品の考察メモや学習整理を快適に。
+          </p>
+          <div>
+            <a
+              href="https://hisator-notebook.com/"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+              class="btn btn-secondary"
+              id="ad-footer-cta"
+            >
+              hisator-notebook.com を見る ↗
+            </a>
+          </div>
+        </aside>
+      </div>
+
+      <div class="rights-note" id="rights-policy">
+        <strong>著作権・権利表記への配慮について：</strong>
+        本サイト「ジョジョ部別完全解説クロニクル」は、荒木飛呂彦氏による『ジョジョの奇妙な冒険』シリーズの魅力を紹介・整理する非公式ファン解説アーカイブです。原作漫画のコマ画像・公式キャラクターイラスト・アニメ映像等の無断転載は一切行わず、オリジナル装飾アート・幾何学SVG紋章・独自文章による解説で構成しています。記載の連載・アニメ情報は2026年12月時点の公開資料に基づいています。
+      </div>
+
+      <div class="footer-bottom">
+        <p style="margin: 0;">© 2026 JOJO CHRONICLE — 非公式部別解説アーカイブ.</p>
+        <div class="footer-links">
+          <a href="#top">トップへ戻る</a>
+          <a href="#parts">第1〜9部解説</a>
+          <a href="#bloodline">血統図・世界線</a>
+          <a href="#stands">スタンド図鑑</a>
+          <a href="#guide">入門診断・検定</a>
+          <a href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer">HisatorNotebook (PR)</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       Character & Stand Detail Modal
+       ====================================================================== -->
+  <div class="modal-backdrop" id="detail-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog" id="detail-modal-dialog">
+      <div class="modal-header">
+        <div id="modal-head-content"></div>
+        <button type="button" class="icon-btn" id="modal-close-btn" aria-label="モーダルを閉じる">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modal-body-content"></div>
+    </div>
+  </div>
+
+  <script src="./data.js?v=1"></script>
+  <script src="./counter.js?v=1"></script>
+  <script src="./app.js?v=1"></script>
+</body>
+</html>
