@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://jojo-chronicle.hisator-notebook.com/sitemap.xml
