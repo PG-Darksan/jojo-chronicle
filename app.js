@@ -763,7 +763,7 @@
       <div class="advisor-grid">
         <div>
           <p style="margin: 0 0 14px; font-size: 0.92rem; color: var(--ink-2);">
-            「ジョジョは長いからどこから始めればいい？」——今の気分や好みのジャンルを1つ選ぶと、おすすめの入門部と観賞ルートをご案内します。
+            「ジョジョは長いからどこから始めればいい？」——今の気分や好みのジャンルを1つ選ぶと、おすすめの入門部と観賞ルートを示す
           </p>
           <div class="advisor-options">
             ${DATA.ADVISOR_PROFILES.map(
