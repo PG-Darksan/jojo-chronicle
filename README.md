@@ -2,7 +2,7 @@
 
 『ジョジョの奇妙な冒険』第1部『ファントムブラッド』から最新第9部『The JOJOLands』まで、全9部を部毎に徹底解説する静的Webアーカイブです。
 
-- **公開URL (GitHub Pages)**: https://pg-darksan.github.io/jojo-chronicle/
+- **公開URL (GitHub Pages)**: https://jojo-chronicle.hisator-notebook.com/
 - **PRスポンサー**: [HisatorNotebook](https://hisator-notebook.com/)
 
 ## 主な収録コンテンツ
